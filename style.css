@@ -5,6 +5,8 @@
   --muted: #7a625a;
   --accent: #e0612f;
   --line: #f0dcc6;
+  --button: #b9471a;
+  --on-button: #ffffff;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -14,6 +16,8 @@
     --muted: #c3ab9f;
     --accent: #ff8a57;
     --line: #3b2f29;
+    --button: #ff8a57;
+    --on-button: #1d1714;
   }
 }
 * { box-sizing: border-box; }
@@ -33,6 +37,18 @@ p, li { color: var(--ink); }
 .muted { color: var(--muted); }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; margin: 20px 0; }
 a { color: var(--accent); }
+.card p { margin: 12px 0 0; }
+.small { font-size: 14px; }
+.button {
+  display: inline-block;
+  background: var(--button);
+  color: var(--on-button);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 999px;
+}
+.button:hover { filter: brightness(1.08); }
 ul { padding-left: 22px; }
 nav { margin-top: 40px; display: flex; gap: 18px; flex-wrap: wrap; font-weight: 600; }
 footer { margin-top: 40px; font-size: 14px; color: var(--muted); }
